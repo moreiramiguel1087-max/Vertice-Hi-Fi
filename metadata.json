@@ -1,0 +1,8 @@
+{
+  "name": "Vertice HI-FI",
+  "description": "Loja de equipamentos musicais hi-fi, gira-discos, amplificadores a válvulas, colunas de referência e áudio de estúdio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
